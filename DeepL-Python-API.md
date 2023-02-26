@@ -95,8 +95,8 @@ Via using `get_usage()` function you can get character usage and document usage 
 
 `if usage.character.valid:`
 
-    `print(f"Character usage: {usage.character.count} of {usage.character.limit}")`
+ `print(f"Character usage: {usage.character.count} of {usage.character.limit}")`
 
 `if usage.document.valid:`
 
-    `print(f"Document usage: {usage.document.count} of {usage.document.limit}")`
+`print(f"Document usage: {usage.document.count} of {usage.document.limit}")`
