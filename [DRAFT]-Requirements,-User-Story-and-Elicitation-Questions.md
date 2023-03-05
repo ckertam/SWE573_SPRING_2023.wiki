@@ -55,4 +55,15 @@ The second persona is Caner. He went to Kabatas High School as a boarding studen
 3. Caner finds some memorial stories that are from 1970 to 2012.
 4. Caner read them and comment on the stories.
 5. Caner follows the user who shared the related stories. 
+
+
 # Elicitation Questions
+1. On which platform should this app be available?
+2. What do you want to add while you are writing your stories?
+3. Do you want to follow other users on the app?
+4. Which register methods be available?
+5. What parts you want to specify while you creating your stories?
+6. How would you like to communicate with other users stories?
+7. Do you want to have a search option for stories?
+8. Would you like to customize profile?
+9. Do you want to have collaboration option with other users?
