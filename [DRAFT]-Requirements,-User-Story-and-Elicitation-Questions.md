@@ -42,19 +42,7 @@
 
 # User Story
 ## Story 1
-The first persona is Aysen. She lives in Zonguldak since 1971. When the year was 1999 she was one of the person who has affected by the Earthquakes in Gölcük and Düzce. Many things changed after the earthquake in their lives. Some buildings are destroyed because of earthquake and some buildings are destroyed after earthquake to renew them. So she wants to share her stories in a platform so that no one will forget the places and memories. Also, she can share her feelings with others that might feel like her.
-1. Aysen logs in the memorial story platform.
-2. Aysen publishes a new memorial story.
-3. Also, Aysen enters a location as search conditions. 
-4. Aysen enters an already shared memorial story that located in her street.
-
-## Story 2
-The second persona is Caner. He went to Kabatas High School as a boarding student. He knows there were a lot of change in the dormitory and school. He is curious about the stories of those who lived and studied Kabatas High School before.
-1. Caner logs in the memorial story platform.
-2. Caner select location and story time in advanced search.
-3. Caner finds some memorial stories that are from 1970 to 2012.
-4. Caner read them and comment on the stories.
-5. Caner follows the user who shared the related stories. 
+The first character Aysen is my mother. She has been living in Zonguldak since 1971. When the year was 1999, she was one of the people affected by the earthquakes in Gölcük and Düzce. I was only 3 years old at the time of the earthquake and they went outside excitedly. She spent about 2 nights outside in a one-story building with me and my father. After the first earthquake in August, my mother did a lot of research and found out that there might be an earthquake in Düzce. Because there were aftershocks every day and there might be another earthquake, she went out every day after my father went to work and sat in the car with me. After the earthquake, many things changed not only in my mother's life but in the lives of all the people affected by the earthquake. Some buildings were demolished because of the earthquake, some buildings were demolished to be renovated after the earthquake. After the earthquake, a lot of lives and order had to be completely rebuilt. 
 
 
 # Elicitation Questions
@@ -67,3 +55,4 @@ The second persona is Caner. He went to Kabatas High School as a boarding studen
 7. Do you want to have a search option for stories?
 8. Would you like to customize profile?
 9. Do you want to have collaboration option with other users?
+10. Would you like to categorize your stories according to visibility for others?
