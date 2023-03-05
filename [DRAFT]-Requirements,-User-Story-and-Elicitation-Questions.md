@@ -9,39 +9,48 @@
 7. When the user sign in, the memorial story platform should redirect the user to login page.
 8. When the user logs in, the memorial story platform shall redirect the user to profile page.
 9. When the user wants to personalize her/his profile page, she/he needs to click "profile" button on the right upper side.
-10. In the memorial story platform users will share their memorial stories.
-11. In the memorial story platform users can comment on others memorial stories.
-12. In the memorial story platform users have to login to create new memorial story.
-13. In the memorial story platform users have to login to comment on memorial story.
-14. In the memorial story platform users have to login to add photos while creating new memorial story.
-15. The memorial stories must need to have one title with at most 100 characters.
-16. The memorial stories must need to have at least 250 character as content.
-17. The memorial stories must have a location information. 
-18. The memorial stories must have one of the year or year-month or year-month-date information.
-19. When the user wants to create new memorial story, she/he clicks the button "Create new memorial story"
-20. While the user creating the memorial story, she/he needs to assign a location to her/his memorial story.
-21. While the user creating the memorial story, she/he needs to assign a valid time information to her/his memorial story.
-22. When the user wants to add some photo to her/his memorial story, she/he clicks the "+" button to add new photo to her/his memorial story.
-23. When the user click the "publish" button, the story will be published on the memorial story platform.
-24. While the user publishing her/his memorial story, she/he can select the memorial stories visibility as "all","only loged in users","only followers","private".
-25. If a memorial stories visibility is selected as "all" then all users can see memorial story.
-26. If a memorial stories visibility is selected as "only loged in users" then only loged in users can see memorial story.
-27. If a memorial stories visibility is selected as "only followers" then only followers of that user can see memorial story.
-28. If a memorial stories visibility is selected as "private" then only the creator of the content can see memorial story.
-29. If the user's content does not match content criterias, then the memorial story platform shall show the "Content does not match required criterias" message.
-30. When the user wants to comment on a memorial story, if she/he has not logged in then there will be a pop up that tells "you need to login"
-31. When the user wants to comment on a memorial story, if she/he has logged in then she/he can write her/his comment on the empty text box below the memorial story.
-32. When the user wrote a comment to a memorial story and wants to send her/his comment, then she/he can click "send comment" button.
-33. When the user who wrote the memorial story wants enable/disable the comments for the memorial story, she/he can select it while posting the memorial story.
-34. When the user clicks "Stories" button, then the memorial story platform will show latest 10 stories titles to the user.
-35. When the user clicks a title of the story, the memorial story platform will show the content of the story.
-36. When the user wants to add a story to her/his favorite list, she/he needs to click "+" button on the right upper side on the story content. 
-37. When the user clicks the content's creator username, then the memorial story platform will show the clicked user's profile page.
-38. When the user enters a username to search box, then the memorial story platform will show the entered user's profile page.
-39. When the user want to follow another user, she/he needs to clicks "follow the user" button while she/he on the user's profile.
-37. When the user clicks "Your Favorite List" tab, the memorial story platform shall show the favorite stories.
-38. When the user clicks "Your Memorial Stories" tab, the software shall show her/his memorial stories in creation time order.
-34. When the user clicks "Your Followers" tab, the software shall show her/his followers usernames in alphabetical order.
-39. When the user clicks "Following" tab, the software shall show her/his following usernames in alphabetical order.
+10. If the user loged in her/his account for the first time, the memorial story platform needs to show a pop up that asks for a username.
+11. The username of a user must be longer than 5 characters and shorter than 16 characters.
+12. The username of a user can consists of only alphabetical characters and numbers.
+13. If the entered username does not match the requirements, then the memorial story platform shall show the "Username cannot be used" error.
+14. If the entered username already exists, then the memorial story platform shall show the "Username already exists" error.
+15. In the memorial story platform users will share their memorial stories.
+16. In the memorial story platform users can comment on others memorial stories.
+17. In the memorial story platform users have to login to create new memorial story.
+18. In the memorial story platform users have to login to comment on memorial story.
+19. In the memorial story platform users have to login to add photos while creating new memorial story.
+20. The memorial stories must need to have one title with at most 100 characters.
+21. The memorial stories must need to have at least 250 character as content.
+22. The memorial stories must have a location information. 
+23. The memorial stories must have one of the year or year-month or year-month-date information.
+24. When the user wants to create new memorial story, she/he clicks the button "Create new memorial story"
+25. While the user creating the memorial story, she/he needs to assign a location to her/his memorial story.
+26. While the user creating the memorial story, she/he needs to assign a valid time information to her/his memorial story.
+27. When the user wants to add some photo to her/his memorial story, she/he clicks the "+" button to add new photo to her/his memorial story.
+28. When the user click the "publish" button, the story will be published on the memorial story platform.
+29. While the user publishing her/his memorial story, she/he can select the memorial stories visibility as "all","only loged in users","only followers","private".
+30. If a memorial stories visibility is selected as "all" then all users can see memorial story.
+31. If a memorial stories visibility is selected as "only loged in users" then only loged in users can see memorial story.
+32. If a memorial stories visibility is selected as "only followers" then only followers of that user can see memorial story.
+33. If a memorial stories visibility is selected as "private" then only the creator of the content can see memorial story.
+34. If the user's content does not match content criterias, then the memorial story platform shall show the "Content does not match required criterias" message.
+35. When the user wants to comment on a memorial story, if she/he has not logged in then there will be a pop up that tells "you need to login"
+36. When the user wants to comment on a memorial story, if she/he has logged in then she/he can write her/his comment on the empty text box below the memorial story.
+37. When the user wrote a comment to a memorial story and wants to send her/his comment, then she/he can click "send comment" button.
+38. When the user who wrote the memorial story wants enable/disable the comments for the memorial story, she/he can select it while posting the memorial story.
+39. When the user clicks "All Stories" button on the left menu, then the memorial story platform will show latest 10 stories titles to the user.
+40. When the user clicks a title of the story, the memorial story platform will show the content of the story.
+41. When the user wants to add a story to her/his favorite list, she/he needs to click "+" button on the right upper side on the story content. 
+42. When the user clicks the content's creator username, then the memorial story platform will show the clicked user's profile page.
+43. When the user enters a username to search box, then the memorial story platform will show the entered user's profile page.
+44. When the user wants to follow another user, she/he needs to clicks "follow the user" button while she/he on the user's profile.
+45. When the user wants to unfollow another user, she/he needs to clicks "unfollow the user" button while she/he on the user's profile.
+46. When the user clicks "Your Favorite List" tab, the memorial story platform shall show the favorite stories.
+47. When the user clicks "Your Memorial Stories" tab, the software shall show her/his memorial stories in creation time order.
+48. When the user clicks "Your Followers" tab, the software shall show her/his followers usernames in alphabetical order.
+49. When the user clicks "Followings" tab, the software shall show her/his following usernames in alphabetical order.
+50. When the user wants to see only the latest stories from her/his followers, then the user needs to click "Following's Stories" button on the left menu.
+51. When the user wants to search for a stories title, then the user needs to enter the words to search box.
+50. When the user clicks "logout" button on the right upper side, then the memorial story platform will log out the user.
 # User Story
 # Elicitation Questions
