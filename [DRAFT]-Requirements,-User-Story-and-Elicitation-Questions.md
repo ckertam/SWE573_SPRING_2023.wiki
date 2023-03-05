@@ -42,15 +42,40 @@
 40. When the user clicks a title of the story, the memorial story platform will show the content of the story.
 41. When the user wants to add a story to her/his favorite list, she/he needs to click "+" button on the right upper side on the story content. 
 42. When the user clicks the content's creator username, then the memorial story platform will show the clicked user's profile page.
-43. When the user enters a username to search box, then the memorial story platform will show the entered user's profile page.
-44. When the user wants to follow another user, she/he needs to clicks "follow the user" button while she/he on the user's profile.
-45. When the user wants to unfollow another user, she/he needs to clicks "unfollow the user" button while she/he on the user's profile.
-46. When the user clicks "Your Favorite List" tab, the memorial story platform shall show the favorite stories.
-47. When the user clicks "Your Memorial Stories" tab, the software shall show her/his memorial stories in creation time order.
-48. When the user clicks "Your Followers" tab, the software shall show her/his followers usernames in alphabetical order.
-49. When the user clicks "Followings" tab, the software shall show her/his following usernames in alphabetical order.
-50. When the user wants to see only the latest stories from her/his followers, then the user needs to click "Following's Stories" button on the left menu.
-51. When the user wants to search for a stories title, then the user needs to enter the words to search box.
-50. When the user clicks "logout" button on the right upper side, then the memorial story platform will log out the user.
+43. The memorial story platform will have a search box on the top left side.
+44. The user's can select the search content on the right side of search box with a drop down menu.
+45. The search content drop down menu will consist of "username", "title", "location of story", "time of story", "creation time of story".
+46. When the user enters a username to search box and select username on dropdown menu , then the memorial story platform will show the most related 10 user's username.
+47. If a user clicks a username in any page of the memorial story platform, she/he will be directed to the user's profile.
+48. When the user wants to follow another user, she/he needs to clicks "follow the user" button while she/he on the user's profile.
+49. When the user wants to unfollow another user, she/he needs to clicks "unfollow the user" button while she/he on the user's profile.
+50. When the user clicks "Your Favorite List" tab, the memorial story platform shall show the favorite stories.
+51. When the user clicks "Your Memorial Stories" tab, the software shall show her/his memorial stories in creation time order.
+52. When the user clicks "Your Followers" tab, the software shall show her/his followers usernames in alphabetical order.
+53. When the user clicks "Followings" tab, the software shall show her/his following usernames in alphabetical order.
+54. When the user wants to see only the latest stories from her/his followers, then the user needs to click "Following's Stories" button on the left menu.
+55. When the user enters a title to search box and select title on dropdown menu , then the memorial story platform will show the most related and latest 
+10 stories with entered title.
+56. When the user enters a location to search box and select location of story on dropdown menu , then the memorial story platform will show the most related and latest 10 stories with that location.
+57. When the user enters a time to search box and select time of story on dropdown menu , then the memorial story platform will show the most related and latest 10 stories with that time.
+58. When the user enters a time to search box and select creation time of story on dropdown menu , then the memorial story platform will show the most related and latest 10 stories with that creation time.
+59. When the user clicks advanced search on the left side of search box, the memorial story platform shall to open a new page for advanced search.
+60. The advanced search page consist of 5 boxes for each of the possible search content "username", "title", "location of story", "time of story", "creation time of story"
+61. When the users want to enter a date for search, the memorial story platform shall allow the user to enter a date interval with usage of ":" between 2 dates.
+62. When the user clicks "logout" button on the right upper side, then the memorial story platform will log out the user.
 # User Story
+## Story 1
+The first persona is Aysen. She lives in Zonguldak since 1971. When the year was 1999 she was one of the person who has affected by the Earthquakes in Gölcük and Düzce. Many things changed after the earthquake in their lives. Some buildings are destroyed because of earthquake and some buildings are destroyed after earthquake to renew them. So she wants to share her stories in a platform so that no one will forget the places and memories. Also, she can share her feelings with others that might feel like her.
+1. Aysen logs in the memorial story platform.
+2. Aysen publishes a new memorial story.
+3. Also, Aysen enters a location as search conditions. 
+4. Aysen enters an already shared memorial story that located in her street.
+
+## Story 2
+The second persona is Caner. He went to Kabatas High School as a boarding student. He knows there were a lot of change in the dormitory and school. He is curious about the stories of those who lived and studied Kabatas High School before.
+1. Caner logs in the memorial story platform.
+2. Caner select location and story time in advanced search.
+3. Caner finds some memorial stories that are from 1970 to 2012.
+4. Caner read them and comment on the stories.
+5. Caner follows the user who shared the related stories. 
 # Elicitation Questions
