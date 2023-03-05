@@ -1,3 +1,7 @@
+# Terminology
+* Software: In this context the software refers to Memorial Story Platform.
+* Story: In this context the story is the main content that is shared by users.  
+
 # Requirements
 1. The memorial story platform will be available only on web.
 2. When the user clicks "Sign in", the memorial story platform should open the form of “Sign in”.
@@ -34,11 +38,13 @@
 33. When the user wants to unfollow another user, she/he needs to clicks "unfollow the user" button while she/he on the user's profile.
 34. The memorial story platform will have a search box on the top left side.
 35. When the users entered a value to search box, the software will show top 10 related stories to the user.
-36. When the user clicks "logout" button on the right upper side, then the memorial story platform will log out the user.
-37. The software should accept requests.
-38. The response time of the requests should not exceed 10 seconds.
-39. The registration of the platform should be verified by email verification.
-40. Email that used for registration should be unique.
+36. The memorial story platform should allow the users edit the stories after they shared it.
+37. When the user clicks "logout" button on the right upper side, then the memorial story platform will log out the user.
+38. The software should accept requests.
+39. The response time of the requests should not exceed 10 seconds.
+40. The registration of the platform should be verified by email verification.
+41. Email that used for registration should be unique.
+
 
 # User Story
 ## Story 1
