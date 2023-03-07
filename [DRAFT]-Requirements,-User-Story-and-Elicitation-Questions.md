@@ -12,16 +12,17 @@ The first character Aysen is my mother. She has been living in Zonguldak since 1
 
 
 # Elicitation Questions
-1. On which platform should this app be available?
-2. What do you want to add while you are writing your stories?
-3. Do you want to follow other users on the app?
-4. Which register methods be available?
-5. What parts you want to specify while you creating your stories?
-6. How would you like to communicate with other users stories?
-7. Do you want to have a search option for stories?
-8. Would you like to customize profile?
-9. Do you want to have collaboration option with other users?
-10. Would you like to categorize your stories according to visibility for others?
+1. Does a memorial story platform help to remember  
+2. On which platform should this app be available?
+3. What do you want to add while you are writing your stories?
+4. Do you want to follow other users on the app?
+5. Which register methods be available?
+6. What parts you want to specify while you creating your stories?
+7. How would you like to communicate with other users stories?
+8. Do you want to have a search option for stories?
+9. Would you like to customize profile?
+10. Do you want to have collaboration option with other users?
+11. Would you like to categorize your stories according to visibility for others?
 
 
 # Terminology
