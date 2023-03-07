@@ -4,6 +4,13 @@
 The first character Aysen is my mother. She has been living in Zonguldak since 1971. When the year was 1999, she was one of the people affected by the earthquakes in Gölcük and Düzce. I was only 3 years old at the time of the earthquake and they went outside excitedly. She spent about 2 nights outside in a one-story building with me and my father. After the first earthquake in August, my mother did a lot of research and found out that there might be an earthquake in Düzce. Because there were aftershocks every day and there might be another earthquake, she went out every day after my father went to work and sat in the car with me. After the earthquake, many things changed not only in my mother's life but in the lives of all the people affected by the earthquake. Some buildings were demolished because of the earthquake, some buildings were demolished to be renovated after the earthquake. After the earthquake, a lot of lives and order had to be completely rebuilt. 
 
 
+
+
+
+
+
+
+
 # Elicitation Questions
 1. On which platform should this app be available?
 2. What do you want to add while you are writing your stories?
