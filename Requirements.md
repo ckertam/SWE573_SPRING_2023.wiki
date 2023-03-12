@@ -50,14 +50,16 @@
 49. The memorial story platform will open a search page when the user clicks search button on top right side.
 50.The search page will allow the user to enter title.
 51. The search page will allow the user to select location.
-52. The search page will allow the user to select date.
-53. The search page will allow the user to enter username.
-54. The search page will allow the user to enter label.
-55. When the user clicks "search" button if at least one search criteria entered, the memorial story platform will show the most related 10 stories to the user.
-56. When the user clicks "search" button if at least one search criteria is not entered, the memorial story platform will show an error.
-57. The memorial story platform should allow the users edit the stories after they shared it.
-58. When the user clicks "logout" button on the right upper side, then the memorial story platform will log out the user.
-59. The software should accept requests.
-60. The response time of the requests should not exceed 10 seconds.
-61. The registration of the platform should be verified by email verification.
-62. Email that used for registration should be unique.
+52. The search page will allow the user to enter a location.
+53. The search page will allow the user to select nearest range.
+54. The search page will allow the user to select date.
+55. The search page will allow the user to enter username.
+56. The search page will allow the user to enter label.
+57. When the user clicks "search" button if at least one search criteria entered, the memorial story platform will show the most related 10 stories to the user.
+58. When the user clicks "search" button if at least one search criteria is not entered, the memorial story platform will show an error.
+59. The memorial story platform should allow the users edit the stories after they shared it.
+60. When the user clicks "logout" button on the right upper side, then the memorial story platform will log out the user.
+61. The software should accept requests.
+62. The response time of the requests should not exceed 10 seconds.
+63. The registration of the platform should be verified by email verification.
+64. Email that used for registration should be unique.
