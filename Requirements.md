@@ -49,10 +49,11 @@
 
 1. The memorial story platform will open a search page when the user clicks search button on top right side.
 1. The search page will allow the user to enter title.
-1. The search page will allow the user to select location.
-1. The search page will allow the user to enter a location.
-1. The search page will allow the user to select nearest range.
-1. The search page will allow the user to select date.
+1. The search page will allow the user to enter start location if the user select exact location radio button.
+1. The search page will allow the user to enter start and end location if the user select interval location radio button.
+1. The search page will allow the user to select before date.
+1. The search page will allow the user to select interval date.
+1. The search page will allow the user to select after date.
 1. The search page will allow the user to enter username.
 1. The search page will allow the user to enter label.
 1. When the user clicks "search" button if at least one search criteria entered, the memorial story platform will show the most related 10 stories to the user.
