@@ -13,9 +13,8 @@
 1. When the user sign in, the memorial story platform should redirect the user to login page.
 1. When the user logs in, the memorial story platform shall redirect the user to profile page.
 1. If the user loged in her/his account for the first time, the memorial story platform needs to show a pop up that asks for a name and username.
-1. The name of a user must be longer than 5 characters and shorter than 40 characters.
 1. The username of a user must be longer than 5 characters and shorter than 40 characters.
-1. The username of a user can consists of only alphabetical characters.
+1. The username of a user can consists of only varying characters.
 1. In the memorial story platform users have to login to create new memorial story.
 1. In the memorial story platform users have to login to comment on memorial story.
 1. The registration of the platform should be verified by email verification.
