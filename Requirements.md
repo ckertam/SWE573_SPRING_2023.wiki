@@ -5,6 +5,7 @@
 1. When the user clicks "logout" button on the right upper side, then the memorial story platform will log out the user.
 1. The software should accept requests.
 1. The response time of the requests should not exceed 10 seconds.
+1. Whole location informations will be kept in geolocation format.
 
 ## User Authentication Requirements
 
