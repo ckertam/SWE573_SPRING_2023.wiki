@@ -1,3 +1,7 @@
+# Terminology
+* Software: In this context the software refers to Memorial Story Platform.
+* Story: In this context the story is the main content that is shared by users.  
+
 # Requirements
 
 ## System Requirements
